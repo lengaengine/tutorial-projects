@@ -1,0 +1,1650 @@
+{
+    "scene": {
+        "name": "Level1",
+        "dimension": "3D",
+        "version": 9,
+        "ambientLightColor": "#DBE8FF",
+        "backgroundColor": "#182341",
+        "ambientLightIntensity": 0.65,
+        "skyboxPath": "",
+        "skyboxSettings": {
+            "horizonColor": "#182341"
+        }
+    },
+    "gameObjects": [
+        {
+            "id": "main-camera",
+            "name": "Main Camera",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 3,
+                        "z": 9
+                    },
+                    "localEulerAngles": {
+                        "x": -9,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "id": "camera",
+                    "type": "Camera",
+                    "projection": "Perspective",
+                    "fieldOfView": 50,
+                    "primary": true
+                },
+                {
+                    "type": "TimelineDirector",
+                    "id": "timelinedirector",
+                    "duration": 6,
+                    "playOnStart": true,
+                    "cameraComponentId": "camera",
+                    "clips": [
+                        {
+                            "duration": 3,
+                            "keys": [
+                                {
+                                    "lens": 45,
+                                    "position": {
+                                        "x": 3.7370799,
+                                        "y": 4.866268,
+                                        "z": 10.91039
+                                    },
+                                    "rotation": {
+                                        "x": -16.042818,
+                                        "y": 18.907606,
+                                        "z": -3.281632e-7
+                                    },
+                                    "time": 0,
+                                    "transition": "Linear"
+                                },
+                                {
+                                    "lens": 45,
+                                    "position": {
+                                        "x": 0.9233976,
+                                        "y": 2.3694189,
+                                        "z": 2.6958556
+                                    },
+                                    "rotation": {
+                                        "x": -16.042818,
+                                        "y": 18.907608,
+                                        "z": 3.3296325e-7
+                                    },
+                                    "time": 3,
+                                    "transition": "Linear"
+                                }
+                            ],
+                            "name": "Shot 1",
+                            "start": 0
+                        },
+                        {
+                            "duration": 3,
+                            "keys": [
+                                {
+                                    "lens": 50,
+                                    "position": {
+                                        "x": 0,
+                                        "y": 3,
+                                        "z": 9
+                                    },
+                                    "rotation": {
+                                        "x": -9.000002,
+                                        "y": 0,
+                                        "z": 0
+                                    },
+                                    "time": 0,
+                                    "transition": "Linear"
+                                },
+                                {
+                                    "lens": 45,
+                                    "position": {
+                                        "x": 1.6157588,
+                                        "y": 2.983817,
+                                        "z": 4.717201
+                                    },
+                                    "rotation": {
+                                        "x": -16.042818,
+                                        "y": 18.907608,
+                                        "z": 3.3296325e-7
+                                    },
+                                    "time": 3,
+                                    "transition": "Linear"
+                                }
+                            ],
+                            "name": "Shot 2",
+                            "start": 3
+                        }
+                    ],
+                    "actors": [],
+                    "bindings": [],
+                    "cues": [],
+                    "audio": [],
+                    "materials": [],
+                    "skipAction": "",
+                    "holdSeconds": 0
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "tag": "Untagged",
+            "layer": 0
+        },
+        {
+            "id": "sun-light",
+            "name": "Sun Light",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 50,
+                        "y": 60,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "DirectionalLight",
+                    "id": "sun",
+                    "color": "#FFF1D6",
+                    "intensity": 1
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "tag": "Untagged",
+            "layer": 0
+        },
+        {
+            "id": "pickup-accent-light",
+            "name": "Pickup Accent Light",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 2.8,
+                        "z": 1.2
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "PointLight",
+                    "id": "light",
+                    "color": "#FFD57A",
+                    "intensity": 1.55,
+                    "range": 9
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "tag": "Untagged",
+            "layer": 0
+        },
+        {
+            "id": "part-3",
+            "name": "Beacon",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 1.7,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "SphereRenderer",
+                    "radius": 0.53,
+                    "id": "renderer",
+                    "color": "#FFB725",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-4",
+            "name": "Pool",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.56,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 50,
+                        "height": 0.3,
+                        "length": 50
+                    },
+                    "id": "renderer",
+                    "color": "#105477",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-5",
+            "name": "Island",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.25,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 5,
+                        "height": 0.6,
+                        "length": 5
+                    },
+                    "id": "renderer",
+                    "color": "#344562",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-6",
+            "name": "Dais",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 0.22,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.2,
+                        "height": 0.34,
+                        "length": 2.2
+                    },
+                    "id": "renderer",
+                    "color": "#79A4BB",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-7",
+            "name": "Plinth",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 0.64,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 1.36,
+                        "height": 0.54,
+                        "length": 1.36
+                    },
+                    "id": "renderer",
+                    "color": "#223553",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-8",
+            "name": "Rim",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": 0.93,
+                        "z": 0
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 1.51,
+                        "height": 0.1,
+                        "length": 1.51
+                    },
+                    "id": "renderer",
+                    "color": "#F69537",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-9",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 3
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-10",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 4
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-11",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 5
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-12",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 6
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-13",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 7
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-14",
+            "name": "Step",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0,
+                        "y": -0.12,
+                        "z": 8
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.35,
+                        "height": 0.32,
+                        "length": 0.87
+                    },
+                    "id": "renderer",
+                    "color": "#6A99B1",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-15",
+            "name": "Halo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -0.96,
+                        "y": 0.79,
+                        "z": -0.84
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": -45
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.84,
+                        "height": 0.135,
+                        "length": 0.18
+                    },
+                    "id": "renderer",
+                    "color": "#FF9934",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-16",
+            "name": "Halo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -0.96,
+                        "y": 2.71,
+                        "z": -0.84
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 45
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.84,
+                        "height": 0.135,
+                        "length": 0.18
+                    },
+                    "id": "renderer",
+                    "color": "#FF9934",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-17",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -2.8,
+                        "y": 1.7999999999999998,
+                        "z": -2.8
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 4.8,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-18",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -2.8,
+                        "y": 4.21,
+                        "z": -2.8
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-19",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -3.4499999999999997,
+                        "y": 1.38,
+                        "z": -1.1999999999999997
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 3.96,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-20",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -3.4499999999999997,
+                        "y": 3.37,
+                        "z": -1.1999999999999997
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-21",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -4.1,
+                        "y": 0.9600000000000001,
+                        "z": 0.40000000000000036
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 3.12,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-22",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -4.1,
+                        "y": 2.5300000000000002,
+                        "z": 0.40000000000000036
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-23",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -4.75,
+                        "y": 0.5399999999999999,
+                        "z": 2.000000000000001
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 2.28,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-24",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -4.75,
+                        "y": 1.69,
+                        "z": 2.000000000000001
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-25",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -5.4,
+                        "y": 0.12,
+                        "z": 3.6000000000000005
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 1.44,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-26",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": -5.4,
+                        "y": 0.85,
+                        "z": 3.6000000000000005
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-27",
+            "name": "Halo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0.96,
+                        "y": 0.79,
+                        "z": -0.84
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 45
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.84,
+                        "height": 0.135,
+                        "length": 0.18
+                    },
+                    "id": "renderer",
+                    "color": "#FF9934",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-28",
+            "name": "Halo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 0.96,
+                        "y": 2.71,
+                        "z": -0.84
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": -45
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 2.84,
+                        "height": 0.135,
+                        "length": 0.18
+                    },
+                    "id": "renderer",
+                    "color": "#FF9934",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-29",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 2.8,
+                        "y": 1.7999999999999998,
+                        "z": -2.8
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 4.8,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-30",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 2.8,
+                        "y": 4.21,
+                        "z": -2.8
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-31",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 3.4499999999999997,
+                        "y": 1.38,
+                        "z": -1.1999999999999997
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 3.96,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-32",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 3.4499999999999997,
+                        "y": 3.37,
+                        "z": -1.1999999999999997
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-33",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 4.1,
+                        "y": 0.9600000000000001,
+                        "z": 0.40000000000000036
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 3.12,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-34",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 4.1,
+                        "y": 2.5300000000000002,
+                        "z": 0.40000000000000036
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-35",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 4.75,
+                        "y": 0.5399999999999999,
+                        "z": 2.000000000000001
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 2.28,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-36",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 4.75,
+                        "y": 1.69,
+                        "z": 2.000000000000001
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-37",
+            "name": "Column",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 5.4,
+                        "y": 0.12,
+                        "z": 3.6000000000000005
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.86,
+                        "height": 1.44,
+                        "length": 0.89
+                    },
+                    "id": "renderer",
+                    "color": "#386785",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        },
+        {
+            "id": "part-38",
+            "name": "Cap",
+            "components": [
+                {
+                    "type": "Transform",
+                    "id": "transform",
+                    "localPosition": {
+                        "x": 5.4,
+                        "y": 0.85,
+                        "z": 3.6000000000000005
+                    },
+                    "localEulerAngles": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "localScale": {
+                        "x": 1,
+                        "y": 1,
+                        "z": 1
+                    }
+                },
+                {
+                    "type": "CubeRenderer",
+                    "size": {
+                        "width": 0.87,
+                        "height": 0.1,
+                        "length": 0.9
+                    },
+                    "id": "renderer",
+                    "color": "#43DFEF",
+                    "enabled": true
+                }
+            ],
+            "active": true,
+            "parentId": null,
+            "layer": 0,
+            "tag": "Untagged"
+        }
+    ],
+    "canvases": []
+}
