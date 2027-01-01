@@ -12,7 +12,7 @@ The Lenga version in each release name is the version the files were made with a
 
 ### Create a Cutscene with the Timeline
 
-For Lenga 0.11.0. Start with [Create a cutscene with the Timeline](https://docs.lengaengine.com/guides/create-a-cutscene-with-the-timeline).
+For Lenga 0.11.0. Start with the [Make a Cutscene](https://docs.lengaengine.com/tutorials/make-a-cutscene) tutorial.
 
 | Download | What it is |
 | --- | --- |
@@ -31,7 +31,7 @@ For Lenga 0.11.0. Start with [Create a cutscene with the Timeline](https://docs.
 
 For more help, see [Open an existing project](https://docs.lengaengine.com/guides/open-an-existing-project).
 
-`Beacon-Cutscene-Assets.zip` holds files to import into a project. It doesn't open in Lenga on its own. The lesson shows where each file goes.
+`Beacon-Cutscene-Assets.zip` holds files to import into a project. It doesn't open in Lenga on its own. In Lenga, select a folder in the **Assets** panel, then select **Import** and choose the files.
 
 ## Use a Newer Version of Lenga
 
