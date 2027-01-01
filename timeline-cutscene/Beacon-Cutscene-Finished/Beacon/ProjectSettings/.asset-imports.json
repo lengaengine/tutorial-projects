@@ -1,0 +1,179 @@
+{
+  "assetImports": {
+    "assets": [
+      {
+        "assetImport": {
+          "assetId": "5d9af589013aafa318720150ef141ff0",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "4b13bee379cf8012fcc6b88781f769e2457e8b653ce5745e9dc92651fecce3ae",
+          "size": 109436,
+          "stamp": "mac:1798736731:916743368"
+        },
+        "path": "Assets/Audio/Ada-Question.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "cc14a03e3e889213636c5282ede07e05",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "508f7806b93cc33853754bf8ea0f6ec7da8cfb584371222bcef506b5c0c01a29",
+          "size": 288044,
+          "stamp": "mac:1798736731:917633994"
+        },
+        "path": "Assets/Audio/Beacon-Chime.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "0390790a2a41acc3b8f79c28d4abd12f",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "39fb32baccc22f085080d1b497a054a3546c3bc68c14d9035d9577c562b050c8",
+          "size": 163670,
+          "stamp": "mac:1798736731:917343619"
+        },
+        "path": "Assets/Audio/Bolt-Answer.wav"
+      },
+      {
+        "content": {
+          "sha256": "58690480e87e46bbb52639731095344d45851a3e25c1f4f2e744fd8c518e97d4",
+          "size": 636,
+          "stamp": "mac:1798736731:915304741"
+        },
+        "identity": {
+          "assetId": "63ba7b6a92c9d915ae9094b1327d9d9b",
+          "type": "AudioMixer"
+        },
+        "path": "Assets/Audio/CutsceneMixer.lenga-audiomixer.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "01ec93fd5be5d8e1b5acd15d564fcaf6",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "7dc4a17b3003e97d1adf4485d280103e06e09966be3860bf462e8d69da03e145",
+          "size": 48044,
+          "stamp": "mac:1798736731:916586743"
+        },
+        "path": "Assets/Audio/Footstep.wav"
+      },
+      {
+        "assetImport": {
+          "assetId": "99208964fe27051b017a68e88927612a",
+          "audio": {
+            "usage": "SoundEffect"
+          },
+          "type": "Audio",
+          "version": 4
+        },
+        "content": {
+          "sha256": "406239cfb2dc053519a60748fdb0d1ef9fd9b389f64a408546ad74871c8b4e02",
+          "size": 768044,
+          "stamp": "mac:1798736731:915601992"
+        },
+        "path": "Assets/Audio/Wind.wav"
+      },
+      {
+        "content": {
+          "sha256": "5abd4ed6caf3b2dcbe08a97a19ed52afdf20282674271df0c2ac36bf716783e5",
+          "size": 128,
+          "stamp": "mac:1798736731:920366789"
+        },
+        "identity": {
+          "assetId": "60c7c91d8ab03e438f6d6af94efe423b",
+          "type": "Material"
+        },
+        "path": "Assets/Materials/Beacon.material.json"
+      },
+      {
+        "assetImport": {
+          "assetId": "ee835e4f8ae52aaccb8c443afded7309",
+          "model": {
+            "loop": true,
+            "playOnAwake": true,
+            "playbackFps": 30.0,
+            "speed": 1.0
+          },
+          "type": "Model",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e2b41bc409bb9e5498b250c4901343363a8aeb236c1ccac93517934781574b9a",
+          "size": 1602604,
+          "stamp": "mac:1798736731:914664615"
+        },
+        "path": "Assets/Models/Robot.glb"
+      },
+      {
+        "content": {
+          "sha256": "16795385c91e537af9e0f53b3675a5cc9881a1d00591e540aae5896a12c95026",
+          "size": 75041,
+          "stamp": "mac:1798736731:920790914"
+        },
+        "identity": {
+          "assetId": "9f953d2396026fee4a0200ec573c8410",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level1.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "1d9d937f304f11d33d4e333745a143ed2ded11ba5444b8c019c61663bc58bce4",
+          "size": 1239,
+          "stamp": "mac:1798736731:918344953"
+        },
+        "identity": {
+          "assetId": "616e0118da5171491ffafd504eebacf5",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/BeaconCutscene.php"
+      },
+      {
+        "content": {
+          "sha256": "04a6527adfc3fea5c47e5d804b39edd7496dbfc969db55ec5854466286d2cf3c",
+          "size": 1556,
+          "stamp": "mac:1798736731:915106866"
+        },
+        "identity": {
+          "assetId": "2633846b67f89ba15321be63aaa038ce",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/CutsceneActor.php"
+      },
+      {
+        "content": {
+          "sha256": "78e2b644360bfc58d9edbf9d1a567dc98bf3981264e8f13268a974a1356aaff6",
+          "size": 1304,
+          "stamp": "mac:1798736731:918043369"
+        },
+        "identity": {
+          "assetId": "8b6918be198d332e538591bc042df836",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/RobotControls.php"
+      }
+    ],
+    "missing": [],
+    "version": 2
+  }
+}

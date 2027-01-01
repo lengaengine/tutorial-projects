@@ -1,0 +1,12 @@
+{
+    "name": "tutorial/beacon",
+    "type": "project",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Beacon\\Game\\": "Assets/"
+        }
+    }
+}

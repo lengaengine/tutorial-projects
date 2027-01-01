@@ -1,0 +1,28 @@
+{
+    "audioMixer": {
+        "name": "CutsceneMixer",
+        "version": 1,
+        "channels": [
+            {
+                "id": "master",
+                "name": "Master",
+                "output": ""
+            },
+            {
+                "id": "ambience",
+                "name": "Ambience",
+                "output": "master"
+            },
+            {
+                "id": "effects",
+                "name": "Effects",
+                "output": "master"
+            },
+            {
+                "id": "voices",
+                "name": "Voices",
+                "output": "master"
+            }
+        ]
+    }
+}
