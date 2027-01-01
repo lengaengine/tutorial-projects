@@ -1,0 +1,20 @@
+{
+  "assetImports": {
+    "assets": [
+      {
+        "content": {
+          "sha256": "2638d5421c32e60875bf59f8de70d77bea0dc203bded41caca63ecb1d9aff4bc",
+          "size": 46694,
+          "stamp": "mac:1798732240:671383937"
+        },
+        "identity": {
+          "assetId": "dc6f2ee8050dfca45fa823ca4065d2c7",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level1.scene.json"
+      }
+    ],
+    "missing": [],
+    "version": 2
+  }
+}

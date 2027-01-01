@@ -1,0 +1,51 @@
+{
+  "assetImports": {
+    "assets": [
+      {
+        "assetImport": {
+          "assetId": "3a75185cd0721a420004bbcfb6133262",
+          "model": {
+            "loop": true,
+            "playOnAwake": true,
+            "playbackFps": 30.0,
+            "speed": 1.0
+          },
+          "type": "Model",
+          "version": 4
+        },
+        "content": {
+          "sha256": "e2b41bc409bb9e5498b250c4901343363a8aeb236c1ccac93517934781574b9a",
+          "size": 1602604,
+          "stamp": "mac:1798736731:729786518"
+        },
+        "path": "Assets/Models/Robot.glb"
+      },
+      {
+        "content": {
+          "sha256": "751ea8604dc4da0edc0518d5ee920aeb72e74b126249ecf24962ed854620ccda",
+          "size": 61113,
+          "stamp": "mac:1798736731:731392687"
+        },
+        "identity": {
+          "assetId": "5835538321d5289aaa95b9fd86ffb636",
+          "type": "Scene"
+        },
+        "path": "Assets/Scenes/Level1.scene.json"
+      },
+      {
+        "content": {
+          "sha256": "04a6527adfc3fea5c47e5d804b39edd7496dbfc969db55ec5854466286d2cf3c",
+          "size": 1556,
+          "stamp": "mac:1798736731:730578269"
+        },
+        "identity": {
+          "assetId": "a0678cf7624724d4d7bed942cb04037c",
+          "type": "Script"
+        },
+        "path": "Assets/Scripts/CutsceneActor.php"
+      }
+    ],
+    "missing": [],
+    "version": 2
+  }
+}

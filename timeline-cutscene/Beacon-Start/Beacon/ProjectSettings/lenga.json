@@ -1,0 +1,76 @@
+{
+    "schemaVersion": 1,
+    "name": "Beacon",
+    "id": "game.beacon",
+    "version": "0.1.0",
+    "projectType": "3D",
+    "window": {
+        "width": 1280,
+        "height": 720,
+        "title": "Beacon",
+        "mode": "Windowed"
+    },
+    "targetFps": 60,
+    "uncappedFrameRate": false,
+    "vsync": true,
+    "editor": {
+        "importDefaults": {
+            "texture2D": {
+                "filter": "Bilinear",
+                "generateMipmaps": false,
+                "alphaIsTransparency": true
+            },
+            "audio": {
+                "usage": "SoundEffect"
+            },
+            "model3D": {
+                "playOnAwake": true,
+                "loop": true,
+                "playbackFps": 30,
+                "speed": 1
+            }
+        },
+        "sceneView": {
+            "showGrid": false,
+            "statesByScene": {
+                "Assets/Scenes/Level1.scene.json": {
+                    "distance": 12,
+                    "pitch": 0.28,
+                    "yaw": 0.33,
+                    "projection": "Perspective",
+                    "roll2D": 0,
+                    "target": {
+                        "x": 0,
+                        "y": 1.55,
+                        "z": 0
+                    }
+                }
+            }
+        }
+    },
+    "rendering": {
+        "colorSpace": "Linear"
+    },
+    "entry": {
+        "scene": "Level1"
+    },
+    "build": {
+        "output": "build/dist",
+        "profile": "Development",
+        "entryScene": "Level1",
+        "allowRestrictedPhpApis": false,
+        "platforms": {
+            "macOS": {
+                "minimumSystemVersion": "11.0"
+            }
+        },
+        "scenes": [
+            {
+                "path": "Assets/Scenes/Level1.scene.json",
+                "name": "Level1",
+                "enabled": true
+            }
+        ]
+    },
+    "engineVersion": "0.11.0"
+}

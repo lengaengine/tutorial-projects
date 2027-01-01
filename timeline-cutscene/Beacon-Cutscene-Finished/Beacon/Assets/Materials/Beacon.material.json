@@ -1,0 +1,8 @@
+{
+    "material": {
+        "name": "Beacon",
+        "shader": "Lit",
+        "version": 2
+    },
+    "baseColor": "#4A4A4A"
+}
